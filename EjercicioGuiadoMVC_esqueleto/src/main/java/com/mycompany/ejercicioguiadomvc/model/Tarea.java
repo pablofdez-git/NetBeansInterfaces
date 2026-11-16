@@ -11,6 +11,29 @@ package com.mycompany.ejercicioguiadomvc.model;
  */
 public class Tarea {
     
-    
-    
+    private String textoTarea;
+    private boolean done;
+
+    public Tarea(String textoTarea) {
+        this.textoTarea = textoTarea;
+        this.done = false;
+    }
+
+    public String getText() {
+        return textoTarea;
+    }
+
+    public boolean isDone() {
+        return done;
+    }
+
+    public void markdone() {
+        this.done = true;
+    }
+
+    @Override
+    public String toString() {
+        return textoTarea;
+    }
+
 }

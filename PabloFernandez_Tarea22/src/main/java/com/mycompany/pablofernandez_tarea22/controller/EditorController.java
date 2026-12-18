@@ -27,8 +27,9 @@ public class EditorController {
         
         vista.setTitulo("Sin Titulo");
         
-        
-        
+        vista.addAbrirListener(e -> abrir());
+        vista.addGuardarListener(e -> guardar());
+        vista.addGuardarComoListener(e -> guardarComo());
     }
     
     private void abrir(){

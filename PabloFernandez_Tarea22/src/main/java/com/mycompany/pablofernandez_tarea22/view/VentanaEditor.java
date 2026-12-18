@@ -36,7 +36,7 @@ public class VentanaEditor extends javax.swing.JFrame {
     }
     
     public void setTitulo(String nombreArchivo){
-        setTitle(nombreArchivo+"- Editor de texto");
+        setTitle(nombreArchivo + " - Editor de texto");
     }
     
     //Crea un FileChooser que solo muestra archivos .txt

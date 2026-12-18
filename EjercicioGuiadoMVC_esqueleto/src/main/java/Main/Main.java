@@ -1,3 +1,5 @@
+package Main;
+
 
 import com.formdev.flatlaf.FlatLightLaf;
 import com.mycompany.ejercicioguiadomvc.controller.TareaController;
